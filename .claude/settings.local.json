@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(/opt/homebrew/bin/node --version)",
+      "Bash(export PATH=\"$PATH:/opt/homebrew/bin\")",
+      "Read(//Users/snagesh3/Applications/**)",
+      "Bash(brew list *)",
+      "Bash(command -v brew)",
+      "Bash(brew --version)",
+      "Bash(command -v git)",
+      "Bash(git --version)",
+      "Bash(xcode-select -p)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git config *)"
+    ]
+  }
+}
